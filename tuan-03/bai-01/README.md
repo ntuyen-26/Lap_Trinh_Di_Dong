@@ -1,4 +1,4 @@
-# Tuần 4 - Bài 1: Navigation và các thành phần UI cơ bản
+# Tuần 3 - Bài 1: Navigation và các thành phần UI cơ bản
 
 Ứng dụng hiển thị các thành phần UI cơ bản của Jetpack Compose, dùng Navigation để chuyển màn hình:
 
