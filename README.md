@@ -2,7 +2,7 @@
 
 Bài tập môn Lập trình di động - Trường Đại học Giao thông vận tải TP.HCM (UTH)
 
-- Sinh viên: Ngọc Tuyến
+- Sinh viên: Nguyễn Thị Ngọc Tuyến
 - Ngôn ngữ: Kotlin
 - Giao diện: Jetpack Compose
 - Công cụ: Android Studio
